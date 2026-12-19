@@ -17,8 +17,7 @@ To write a Python program that defines a **lambda function** which takes two arg
     
     print(f(a,b))
 ## Output
-    15
-    15
-    30
+ <img width="890" height="722" alt="image" src="https://github.com/user-attachments/assets/17e1f810-60cf-4e1e-b872-7ed1270d0557" />
+
 ## Result
 Thus, the program has been successfully executed.
