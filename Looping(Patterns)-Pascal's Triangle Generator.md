@@ -44,13 +44,7 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
              print()
 
 ## Sample Output
-         Enter number of rows: 7
-               1 
-              1 1 
-             1 2 1 
-            1 3 3 1 
-           1 4 6 4 1 
-          1 5 10 10 5 1 
-         1 6 15 20 15 6 1 
+<img width="1022" height="777" alt="image" src="https://github.com/user-attachments/assets/3ded0c12-2eec-4a6c-8fc6-cf006b385b98" />
+
 ## Result
 Thus, the program has been successfully executed
