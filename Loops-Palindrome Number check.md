@@ -36,7 +36,7 @@ To write a Python program that checks whether a given number is a **palindrome**
          
                  print("The given number {} is not a palindrome".format(num))
 ## Output
-         15
-         The given number 15 is not a palindrome
+<img width="1112" height="262" alt="image" src="https://github.com/user-attachments/assets/8782911c-6dbf-4d90-bd96-c732eb4186d3" />
+
 ## Result
 Thus, the program has been successfully executed .
