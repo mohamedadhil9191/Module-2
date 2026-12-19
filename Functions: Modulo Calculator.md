@@ -20,9 +20,8 @@ To write a Python program that defines a function which accepts two values and r
     print("modulo is", result(a, b))     
 
 ## Output
-    2
-    5
-    modulo is 2
+  <img width="1225" height="547" alt="image" src="https://github.com/user-attachments/assets/696ac4a6-b7bb-4fa4-bf9c-9ac12826e749" />
+
 
 ## Result
 The program to return two values modulo is successful.
