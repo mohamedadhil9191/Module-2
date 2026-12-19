@@ -15,6 +15,7 @@ To write a Python program to convert the number **16** into its **binary represe
     print(y)
 
 ## Output
-    0b10000
+  <img width="1130" height="512" alt="image" src="https://github.com/user-attachments/assets/a983d156-7687-4e1e-87b5-f651b86cfbf5" />
+
 ## Result
 Thus, the python program to convert a number to binary representation using built-in functions is executed successfully
